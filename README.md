@@ -2,16 +2,21 @@
     <img src="assets/profile-banner.svg" width="100%" alt="Banner do perfil">
 </p>
 
-## 📌 João Vitor Pereira
+### About Me
 
-*Análise de Dados*
+Based in Brazil, I am pursuing a degree in Information Systems at Universidade do Vale do Sapucaí, with a focus on Data Analytics and Business Intelligence.
 
-Estudante de Sistemas de Informação na Universidade do Vale do Sapucaí, com foco em análise de dados. Tenho forte interesse em processos, dados e na forma como a tecnologia pode transformar rotinas operacionais. Estou desenvolvendo projetos de portfólio com Python, Pandas e Plotly para praticar o ciclo completo de análise: tratamento dos dados, exploração, visualização e construção de dashboards. Busco minha primeira oportunidade como Analista de Dados Júnior em regime remoto. Conecte-se comigo: "[LinkedIn](https://www.linkedin.com/in/joaoviper)" e "[Instagram](https://www.instagram.com/joao.vippe?dmpr=Y3QwdnhwM25tb2Fr&utm_source=qr)".
+I currently work in Operational Excellence, with a focus on data intelligence, process improvement, automation, and industrial productivity.
+
+I am building portfolio projects using Python, Pandas, and Plotly, covering the full data analysis workflow, from data cleaning and exploratory analysis to data visualization and dashboard development.
+
+I am seeking my first remote opportunity as a Junior Data Analyst, where I can apply my analytical skills and contribute to data-driven decision-making.
+
+[LinkedIn](https://www.linkedin.com/in/joaoviper)" e "[Instagram](https://www.instagram.com/joao.vippe?dmpr=Y3QwdnhwM25tb2Fr&utm_source=qr)".
 
 ---
 
 ### 🤖 Linguagens e Tecnologias
-
 
 <img 
     aling="left"
@@ -57,4 +62,5 @@ Estudante de Sistemas de Informação na Universidade do Vale do Sapucaí, com f
 ---
 
 ### 📊 Estatísticas do GitHub
+
 ![Minhas métricas do GitHub](./github-metrics.svg)
