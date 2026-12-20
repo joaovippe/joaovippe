@@ -18,7 +18,13 @@ I am seeking my first remote opportunity as a Junior Data Analyst, where I can a
 [![Email](https://img.shields.io/badge/Email-3693F3?style=for-the-badge&logo=icloud&logoColor=white)](mailto:joaovippe@icloud.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/joao_vippe/)
 
-[LinkedIn](https://www.linkedin.com/in/joaoviper)" e "[Instagram](https://www.instagram.com/joao.vippe?dmpr=Y3QwdnhwM25tb2Fr&utm_source=qr)".
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
