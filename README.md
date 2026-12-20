@@ -12,6 +12,12 @@ I am building portfolio projects using Python, Pandas, and Plotly, covering the 
 
 I am seeking my first remote opportunity as a Junior Data Analyst, where I can apply my analytical skills and contribute to data-driven decision-making.
 
+## Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/joaoviper/)
+[![Email](https://img.shields.io/badge/Email-3693F3?style=for-the-badge&logo=icloud&logoColor=white)](mailto:joaovippe@icloud.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/joao_vippe/)
+
 [LinkedIn](https://www.linkedin.com/in/joaoviper)" e "[Instagram](https://www.instagram.com/joao.vippe?dmpr=Y3QwdnhwM25tb2Fr&utm_source=qr)".
 
 ---
