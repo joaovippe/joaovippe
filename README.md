@@ -26,50 +26,23 @@ I am seeking my first remote opportunity as a Junior Data Analyst, where I can a
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
----
+## Featured Projects
 
-### 🤖 Linguagens e Tecnologias
+### [Email Automation with Python](https://github.com/joaovippe/automacao-emails-python)
 
-<img 
-    aling="left"
-    alt="Python"
-    title="Python"
-    width="30px"
-    style="margin-right: 20px;"  
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    aling="left"
-    alt="SQL"
-    title="SQL"
-    width="30px"
-    style="margin-right: 20px;"   
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" 
-/>
-<img 
-    aling="left"
-    alt="MySQL"
-    title="MySQL"
-    width="30px"
-    style="margin-right: 20px;"  
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
-/>
-<img 
-    aling="left"
-    alt="PowerBI"
-    title="PowerBI"
-    width="25px"
-    style="margin-right: 20px;"   
-    src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/refs/heads/main/SVG/Power-BI.svg"
-/>
-<img 
-    aling="left"
-    alt="Excel"
-    title="Excel"
-    width="30px"
-    style="margin-right: 20px;" 
-    src="https://cdn.jsdelivr.net/gh/sempostma/office365-icons@master/svg/excel.svg"
-/>
+Automation of repetitive email-sending tasks in Microsoft Outlook using Python and PyAutoGUI, designed to improve operational efficiency and reduce manual effort.
+
+**Technologies:** Python, PyAutoGUI
+
+
+
+
+
+
+
+
+
+
 
 ---
 
