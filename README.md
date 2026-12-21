@@ -34,10 +34,10 @@ Automation of repetitive email-sending tasks in Microsoft Outlook using Python a
 
 **Technologies:** Python, PyAutoGUI
 
-### GitHub Contributions
+## GitHub Contributions
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg"
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg"
        alt="GitHub 3D Contribution Graph"
        width="100%" />
 </p>
