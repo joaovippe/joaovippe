@@ -9,7 +9,6 @@ on:
   push:
     branches:
       - main
-      - redesign-profile
     paths:
       - ".github/workflows/profile-3d.yml"
 
