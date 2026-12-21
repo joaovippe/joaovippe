@@ -1,8 +1,8 @@
 <p align="center">
-    <img src="assets/profile-banner.svg" width="100%" alt="Banner do perfil">
+    <img src="assets/profile-banner.svg" width="100%" alt="João Vitor Pereira - Profile Banner">
 </p>
 
-### About Me
+## About Me
 
 Based in Brazil, I am pursuing a degree in Information Systems at Universidade do Vale do Sapucaí, with a focus on Data Analytics and Business Intelligence.
 
@@ -12,7 +12,7 @@ I am building portfolio projects using Python, Pandas, and Plotly, covering the 
 
 I am seeking my first remote opportunity as a Junior Data Analyst, where I can apply my analytical skills and contribute to data-driven decision-making.
 
-## Connect with me
+## Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/joaoviper/)
 [![Email](https://img.shields.io/badge/Email-3693F3?style=for-the-badge&logo=icloud&logoColor=white)](mailto:joaovippe@icloud.com)
