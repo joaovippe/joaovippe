@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250">
+
+    <defs>
+        <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0B1120"/>
+            <stop offset="100%" stop-color="#142B46"/>
+        </linearGradient>
+    </defs>
+
+    <rect width="1000" height="250" rx="15" fill="url(#background)"/>
+
+    <text x="50" y="95" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#FFFFFF">
+        João Vitor Pereira
+    </text>
+
+    <text x="50" y="136" font-family="Arial, sans-serif" font-size="23" fill="#38BDF8">
+        Data Analytics | Business Intelligence
+    </text>
+
+    <text x="50" y="183" font-family="Arial, sans-serif" font-size="17" fill="#94A3B8">
+        Turning data into actionable insights.
+    </text>
+
+    <polyline points="720,175 770,135 820,155 870,85 930,50"
+        fill="none" stroke="#38BDF8" stroke-width="3"/>
+
+    <circle cx="720" cy="175" r="5" fill="#38BDF8"/>
+    <circle cx="770" cy="135" r="5" fill="#38BDF8"/>
+    <circle cx="820" cy="155" r="5" fill="#38BDF8"/>
+    <circle cx="870" cy="85" r="5" fill="#38BDF8"/>
+    <circle cx="930" cy="50" r="5" fill="#38BDF8"/>
+
+</svg>
